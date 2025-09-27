@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-sky-400 via-blue-400 to-indigo-500 min-h-screen flex items-center justify-center font-sans">
+
+  <div class="w-[380px] sm:w-[400px] bg-white/10 backdrop-blur-xl rounded-3xl shadow-2xl p-8 text-white">
+    
+    <!-- Search Bar -->
+    <div class="flex gap-3 items-center mb-6">
+      <input 
+        type="text" 
+        placeholder="Search by city..." 
+        class="flex-1 bg-white/10 border border-white/30 rounded-xl py-3 px-4 placeholder-white placeholder-opacity-70 text-white focus:outline-none focus:ring-2 focus:ring-white"
+      />
+      <button class="bg-white/20 hover:bg-white/30 transition-all rounded-xl px-5 py-3 shadow-lg">
+        🔍
+      </button>
+    </div>
+
+    <!-- Location -->
+    <div class="text-center text-xl font-semibold tracking-wide mb-4">
+      Kolkata, India
+    </div>
+
+    <!-- Weather Info -->
+    <div class="flex items-center justify-between mb-6">
+      <img src="assets/sunny.cloud.jpg" alt="Partly Cloudy" class="w-24 h-24 object-contain" />
+      <div class="text-right">
+        <div class="text-4xl font-bold">20°C</div>
+        <div class="text-lg text-white/80">Partly Cloudy</div>
+      </div>
+    </div>
+
+    <!-- Extra Info -->
+    <div class="grid grid-cols-2 gap-4">
+      <!-- Feels Like -->
+      <div class="bg-white/10 p-4 rounded-2xl flex items-center gap-3 shadow-md">
+        <img src="assets/emoji.jpg" alt="Feels like" class="w-8 h-8" />
+        <div>
+          <p class="text-sm">Feels like</p>
+          <p class="text-lg font-semibold">18°C</p>
+        </div>
+      </div>
+
+      <!-- Wind Speed -->
+      <div class="bg-white/10 p-4 rounded-2xl flex items-center gap-3 shadow-md">
+        <img src="assets/wind.jpg" alt="Wind" class="w-8 h-8" />
+        <div>
+          <p class="text-sm">Wind Speed</p>
+          <p class="text-lg font-semibold">12 km/h</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>

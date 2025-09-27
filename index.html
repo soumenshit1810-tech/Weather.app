@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+</head>
+
+<body class="bg-sky-400">
+
+    <div class="bg-blue-400 w-[400px] m-auto mt-10 rounded-xl shadow-2xl px-10 py-10">
+        <div class="flex item-center gap-2 justify-between">
+            <input class="w-full border-2 border-sky-900 rounded-xl py-3 px-2 text-white" id="" type="text" placeholder="Search by city...">
+            <button class="bg-sky-300 text-white rounded-xl py-3 px-4 hover:bg-sky-700 hover:cursor-pointer shadow-xl">Search</button>
+        </div>
+        <span class=" flex items-center">Kolkata,India</span>
+
+
+        <div class="flex flex-row items-center pt-5">
+            <img class="w-40" src="assets/sunny.cloud.jpg" alt="">
+            <span class="text-2xl font-bold text-sky-900">20&deg;C</span>
+            <span class="text-2xl font-bold text-sky-900">Partly cloudy</span>
+        </div>
+
+        <div class="flex items-center justify-between pt-5">
+            <div class="flex bg-indigo-400 items-center p-5 rounded-xl shadow-2xl ">
+                <div>
+                    <img class="w-10 h-9" src="assets/emoji.jpg" alt="">
+                    <span>Feels like</span>
+
+                </div>
+                <span>18&deg;C</span>
+
+            </div>
+            <div class="flex bg-indigo-400 items-center p-5 rounded-xl shadow-2xl">
+                <div>
+                    <img class="w-10 h-8" src="assets/wind.jpg" alt="">
+                    <span class="text-sm">Wind speed</span><br>
+                    <span class="text-lg font-semibold text-sm">12 km/h</span>
+
+                </div>
+                <span>18&deg;C</span>
+            </div>
+        </div>
+        
+    </div>
+
+</body>
+
+</html>
